@@ -1,5 +1,8 @@
 Сколько октав находится в диапазоне 20 Гц-20 кГц?
 
+[![image](https://github.com/aibolem/atom-simulator/assets/102619282/28e32343-8b37-4749-a909-0d6668a90a1f)
+](https://youtu.be/a69cKxFema8)
+
 
 Диапазон частот от 20 Гц до 20 кГц охватывает примерно 10 октав. Формула расчета количества октав в частотном диапазоне: log2(высшая частота/низкая частота). Применяя эту формулу к заданному диапазону, получаем log2(20000/20) ≈ 10,64, что округляет до 10 октав.
 
@@ -30,3 +33,13 @@ https://www.youtube.com/watch?v=iyVbHwclTOA
 sources: https://poe.com/chat/28elpcbhgxqkx85o5gb
 
 https://www.quora.com/How-many-octaves-are-there-from-20Hz-20kHz
+
+https://www.musical-u.com/learn/how-many-octaves-are-there-from-20hz-20khz/
+
+where my Question was born? 
+
+I created and ₽ublisched Extented ₽e ©h TABLE [ЧОӨ TbIi©$Å₽ ₽Å$©iidTჼ'](https://github.com/aibolem/TbIICSA_p_beta_Ch/) upp to 400 ©²hЭ€₽℞¥ or p_Chelements ...
+... but it was just begining ... 
+
+![image](https://github.com/aibolem/atom-simulator/assets/102619282/33753eff-a8b8-403c-acfb-ef3fc45fbebd)
+
