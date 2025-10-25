@@ -1,4 +1,4 @@
-Сколько октав находится в диапазоне 20 Гц-20 кГц?
+[Сколько октав находится в диапазоне 20 Гц-20 кГц?](https://github.com/aibolem/atom-simulator/wiki/20-hz%E2%80%9020-khz-Octaves-%7C%7CI%E2%84%9E%C3%85%C2%A9lI%7C%7C-%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE-%D0%BE%D0%BA%D1%82%D0%B0%D0%B2-%D0%BD%D0%B0%D1%85%D0%BE%D0%B4%D0%B8%D1%82%D1%81%D1%8F-%D0%B2-%D0%B4%D0%B8%D0%B0%D0%BF%D0%B0%D0%B7%D0%BE%D0%BD%D0%B5-20-%D0%93%D1%86%E2%80%9020-%D0%BA%D0%93%D1%86%3F)
 
 [![image](https://github.com/aibolem/atom-simulator/assets/102619282/28e32343-8b37-4749-a909-0d6668a90a1f)
 ](https://youtu.be/a69cKxFema8)
